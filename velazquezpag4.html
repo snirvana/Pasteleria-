@@ -1,0 +1,246 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>VELAZQUEZPAG4</title>
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    </head>
+    <body>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <li class="nav-item active"></li>
+        <a class="navbar-brand" href="index.html">INICIO</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <li class="nav-item active">
+              <a class="nav-link" href="velazquezpag0.html">INTRODUCCIÓN<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velazquezpag1.html">Recetas faciles<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velazquezpag2.html">Postres saludables<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velazquezpag3.html">Postres mexicanos<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velazquezpag4.html">Tendencia<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velazquezpag5.html">Pedidos<span class="sr-only">(current)</span></a>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0" onsubmit="return redirigir(event)">
+  <input 
+    id="busqueda"
+    class="form-control mr-sm-2" 
+    type="search" 
+    placeholder="Buscar"
+    required
+  >
+
+  <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+    BUSCAR
+  </button>
+</form>
+
+<script>
+function redirigir(e) {
+  e.preventDefault();
+
+  let valor = document.getElementById("busqueda").value.toLowerCase();
+
+  if (valor.includes("inicio")) {
+    window.location.href = "index.html";
+  } else if (valor.includes("Recetas faciles")) {
+    window.location.href = "velazquezpag1.html";
+  } else if (valor.includes("postres saludables")) {
+    window.location.href = "velazquezpag2.html";
+  } else if (valor.includes("postres mexicanos")) {
+    window.location.href = "velazquezpag3.html";
+  } else if (valor.includes("tendencias") || valor.includes("resenas")) {
+    window.location.href = "velazquezpag4.html";
+  } else if (valor.includes("pedidos")) {
+    window.location.href = "velazquezpag5.html";
+  } else if (valor.includes("Introducción")) {
+    window.location.href = "velazquezpag0.html";
+    alert("No se encontró la búsqueda");
+  }
+}
+</script>
+        </div>
+      </nav>      
+        <img src="imagenes/bane4.JPG" WIDTH="100%" ALIGN="MIDDLE">
+        <h1 Align="center"> TENDENCIA EN POSTRES </h1>
+        
+            <h2 align="center">SELECCION ESPECIAL</h2>
+            <table width=80% align=center border=3>
+                <tr>
+                    <td><img src="imagenes/Mousse.JPG" width="100%"></td>
+                    <td><img src="imagenes/Brownie.JPG" height="100%" width="100%"></td>
+                    <td><img src="imagenes/macarones.JPG" width="100%"></td>
+                    <td><img src="imagenes/cota.JPG" height="100%" width="100%"></td>
+                    <td><img src="imagenes/japones.JPG" width="100%"></td>
+                    <td><img src="imagenes/pastel.JPG" width="100%"></td>
+                </tr>
+            </table><br>
+            <h2 align="center">NUESTROS POSTRES DESTACADOS</h2>
+<table width="80%" align="center">
+ <tr align="center">
+<td bgcolor="#BFEFFF">
+ <h3>Postres mini</h3>
+ <img src="imagenes/mini.JPG" width="120"><br>
+ Precio: $15
+</td>
+ <td bgcolor="#BFEFFF">
+ <h3>Gelatina mosaico creativa</h3>
+ <img src="imagenes/Gelatinamosaicocreativa.JPG" width="120"><br>
+ Precio: $35
+ </td>
+<td bgcolor="#BFEFFF">
+ <h3>Pastel tres leches moderno</h3>
+ <img src="imagenes/donarellena.JPG" width="120"><br>
+ Precio: $45
+ </td>
+<td bgcolor="#BFEFFF">
+ <h3>Donas rellenas gourmet</h3>
+ <img src="imagenes/pasteldetresleches.JPG" width="120"><br>
+ Precio: $40
+ </td>
+<td bgcolor="#BFEFFF">
+ <h3>Postres con pistacho</h3>
+ <img src="imagenes/Postres con pistacho.JPG" width="120"><br>
+ Precio: $20
+ </td>
+<td bgcolor="#BFEFFF">
+ <h3>Postres con mezcla dulce-picante</h3>
+ <img src="imagenes/Postres con mezcla dulce-picante.JPG" width="120"><br>
+ Precio: $30
+ </td>
+ </tr>
+</table>
+        </body>
+</html>
+<h2 align="center">POSTRES MAS PEDIDOS</h2>
+<table width=85% align=center border=3>
+    <tr align=center>
+        <td><img src="imagenes/Helados artesanales con combinaciones raras.JPG" width="95%"></td>
+        <td><img src="imagenes/Postres con mezcla dulce-picante.JPG" width="99%"></td>
+        <td><img src="imagenes/Postres con impresión 3D o diseños tecnológicos.JPG" witdh="100%"></td>
+        <td><img src="imagenes/passs.JPG" witdth="100%"></td>
+    </tr>
+    <tr align=center>
+        <td><a href="https://www.gelatecgroup.com/tipos-de-helados/">Helados artesanales</a><br></td>
+        <td><a href="https://www.allrecipes.com/gallery/sweet-spicy-dessert-recipes-with-cayenne-pepper/">Postres sin azúcar o saludables</a><br></td>
+        <td><a href="https://abax3dtech.com/2021/05/27/moldes-3d-todo-lo-que-se-puede-hacer-para-reposteria-con-impresion-3d/">Postres con impresión 3D</a><br></td>
+        <td><a href="https://mx.pinterest.com/lrwodzi/carrot-cake/">Carrot cake </a><br></td>
+    </tr>
+    <tr align=center>
+        <td><img src="imagenes/tarta.JPG"width="102%"></td>
+        <td><img src="imagenes/Crepas dulces gourmet.JPG" height="90%" width="101%"></td>
+        <td><img src="imagenes/pag41.JPG" width="102%"></td>
+        <td><img src="imagenes/Postres experimentales.JPG" height="90%" width="89%"></td>
+    </tr>
+    <tr align=center>
+        <td><a href="https://www.elle.com/es/gourmet/recetas-cocina/g61005879/recetas-tartas-frutas/">Tartas con frutas y estilo “natural”</a><br></td>
+        <td><a href="https://www.creperia.com.mx/">Crepas dulces gourmet</a><br></td>
+        <td><a href="https://www.elle.com/es/gourmet/g45481619/batidos-recetas/">Smoothies dulces tipo postre</a><br></td>
+        <td><a href="https://www-cupcakeproject-com.translate.goog/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc">Postres experimentales</a><br></td>
+    </tr>
+</table>
+<h2 align="center">REDES SOCIALES</h2>
+<table width=25% align=center border=3>
+    <tr>
+      <td><a href="https://oztodoparareposteria.mx/"><img src="imagenes/wha.PNG" width="100%"></td>
+        <td><a href="https://www.elglobo.com.mx/"><img src="imagenes/feblo.PNG" width="100%"></a></td>
+        <td><a href="https://elmundodelareposteria.com/?srsltid=AfmBOooywTHBtJbsNn_PsHazoZfI5qNs3Vg7Qq7tMvx53xIv8A6Vum1h"><img src="imagenes/you.PNG" width="100%"></a></td>
+        <td><a href="https://www.instagram.com/parapastelestodo/"><img src="imagenes/inst.PNG" width="100%"></a></td>
+    </tr>
+</table>
+<div class="container-fluid">
+  <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
+    
+    <!-- INDICADORES -->
+    <ol class="carousel-indicators">
+      <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+      <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+      <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+      <li data-target="#carouselExampleCaptions" data-slide-to="3"></li>
+      <li data-target="#carouselExampleCaptions" data-slide-to="4"></li>
+      <li data-target="#carouselExampleCaptions" data-slide-to="5"></li>
+    </ol>
+
+<style>
+.carousel-item img {height: 300px; width:300px/* altura tipo banner */
+  object-fit: cover;}
+</style>
+    <div class="carousel-inner">
+      
+      <div class="carousel-item active">
+        <img src="imagenes/KJ.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Pastel cremoso de queso</h5>
+          <p>Barato y rico sabor queso dulce</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="imagenes/MC2.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Macarrones de café</h5>
+          <p>Deliciosos y crujientes</p>
+        </div>
+      </div>
+
+      <div class="carousel-item"> 
+        <img src="imagenes/MSS.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Pastelito en vaso</h5>
+          <p>Sabor a chocolate con café</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="imagenes/DLL.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Dona de fresa con decoración</h5>
+          <p>Rico y lindo a la vez</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="imagenes/CST.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Cheesecake con frutas</h5>
+          <p>Delicioso y no empalagoso</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="imagenes/brr.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Brownie de chocolate</h5>
+          <p>Delicioso con helado de vainilla</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CONTROLES -->
+    <a class="carousel-control-prev" href="#carouselExampleCaptions" role="button" data-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </a>
+
+    <a class="carousel-control-next" href="#carouselExampleCaptions" role="button" data-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </a>
+
+  </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+</body>
+</html>
